@@ -46,6 +46,7 @@ General-purpose services for sharing text, notes, logs, or code snippets.
 - [Pastething](https://pastething.com) - Pastebin service; related host: `share.pastething.com`.
 - [Pasting.rf.gd](http://pasting.rf.gd/) - Pastebin service.
 - [cv.cm](https://cv.cm/en/clip/) - No-login cloud clipboard for text, images, and files (gone after 10 views or 24 hours). Same site also runs PDF, image, and QR tools in the browser without uploading.
+- [SkipLogin](https://skiplogin.com) - No-account temporary page for plain text, links, and files (7 files / 100 MB per page); auto-deletes in 1–48 hours; optional password and read-only lock; workspaces are noindex. Web app with optional [CLI](https://github.com/Subhash23jan/skiplogin-cli).
 - [Rentry](https://rentry.co/) - Markdown paste and publishing service.
 - [Notes.io](https://notes.io) - Short note sharing.
 - [Quick Highlighter](https://quickhighlighter.com) - Paste and syntax highlighting service.
