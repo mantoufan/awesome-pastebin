@@ -46,6 +46,7 @@ General-purpose services for sharing text, notes, logs, or code snippets.
 - [Pastething](https://pastething.com) - Pastebin service; related host: `share.pastething.com`.
 - [Pasting.rf.gd](http://pasting.rf.gd/) - Pastebin service.
 - [cv.cm](https://cv.cm/en/clip/) - No-login cloud clipboard for text, images, and files (gone after 10 views or 24 hours). Same site also runs PDF, image, and QR tools in the browser without uploading.
+- [PasteHub](https://www.defu5.top/) - No-signup online clipboard for text and images across devices via QR code, link, or a 6-character code; transfers expire after 10 minutes; open source and self-hostable.
 - [Rentry](https://rentry.co/) - Markdown paste and publishing service.
 - [Notes.io](https://notes.io) - Short note sharing.
 - [Quick Highlighter](https://quickhighlighter.com) - Paste and syntax highlighting service.
